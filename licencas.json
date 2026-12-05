@@ -4,8 +4,10 @@
     "ESPETARIADOZE": {
       "client": "Espetaria do Zé",
       "status": "active",
-      "expiresAt": "2026-12-19",
-      "message": "O período de demonstração terminou. Para continuar usando o Comandaria, fale com a gente."
+      "expiresAt": "2027-02-02",
+      "message": "O período de demonstração terminou. Para continuar usando o Comandaria, fale com a gente.",
+      "issuedAt": "2026-12-05T22:38:27Z",
+      "signature": "L9H0r6np3lR3lBz+wdOyZC7d8KpvhCeZIM9zEhUMTNEB1aUhUQ54wqszEPnguODu/Q1E6OVtSX11V/EZx/v+AA=="
     }
   }
 }
