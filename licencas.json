@@ -8,6 +8,14 @@
       "message": "O período de demonstração terminou. Para continuar usando o Comandaria, fale com a gente.",
       "issuedAt": "2026-12-07T14:05:57Z",
       "signature": "AJRwzgQigc3MFR3rPENOG0ItgHMJRHCwQ+dMUrR3I8XLIuLy2xQ5XLv03YQ1gy9zb16bAOAg0oWO6fIEtgfnDA=="
+    },
+    "ESPETARIATESTE": {
+      "client": "CLIENTE TESTE",
+      "status": "active",
+      "expiresAt": "2027-02-20",
+      "message": "Entre em contato com o suporte.",
+      "issuedAt": "2026-12-07T14:06:56Z",
+      "signature": "JvRQHWeNXE6jJTIDYffiLxCVxNB2fedR4ho25+8m/PFA5FbpFw8+UNUNu0aVGG0Jf414egXfcmgnkLSEgvXUBA=="
     }
   }
 }
