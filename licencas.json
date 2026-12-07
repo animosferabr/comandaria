@@ -8,6 +8,14 @@
       "message": "O período de demonstração terminou. Para continuar usando o Comandaria, fale com a gente.",
       "issuedAt": "2026-12-05T22:38:27Z",
       "signature": "L9H0r6np3lR3lBz+wdOyZC7d8KpvhCeZIM9zEhUMTNEB1aUhUQ54wqszEPnguODu/Q1E6OVtSX11V/EZx/v+AA=="
+    },
+    "ESPETARIA": {
+      "client": "Espetaria do Zé",
+      "status": "active",
+      "expiresAt": "2027-03-07",
+      "message": "Essa licença expirou. Por favor, entre em contato com o desenvolvedor.",
+      "issuedAt": "2026-12-07T13:09:21Z",
+      "signature": "2lRdb0iKIVvbd+1jp8tkRlkVttZupEt71iZUocWY2r7AVoLA9N1m9Gnr1XvTVHdTwxE6qvdcqaSlaflve3lJBw=="
     }
   }
 }
